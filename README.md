@@ -1,33 +1,32 @@
+# 🌐 Live Application 
+⭐My Serverpod App – Flutter Full-Stack Application 
 
-# ⭐ My Serverpod App – Flutter Full-Stack Application
-
-A full-stack application built using **Flutter, Dart, and Serverpod**, with PostgreSQL database integration and cloud deployment.
-
+A full-stack application built using Flutter, Dart, and Serverpod, with PostgreSQL database integration and cloud deployment.
 <p align="left">
-  <img src="https://img.shields.io/badge/FLUTTER-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-  <img src="https://img.shields.io/badge/DART-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
-  <img src="https://img.shields.io/badge/SERVERPOD-6554C0?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/POSTGRESQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/DOCKER-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <a href="https://flutter.dev/">
+    <img src="https://img.shields.io/badge/Flutter-0D47A1?style=flat-square&logo=flutter&logoColor=white" />
+  </a>
+  <a href="https://dart.dev/">
+    <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" />
+  </a>
+  <a href="https://serverpod.dev/">
+    <img src="https://img.shields.io/badge/Serverpod-6C63FF?style=flat-square&logoColor=white" />
+  </a>
+  <a href="https://www.postgresql.org/">
+    <img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" />
+  </a>
+  <a href="https://www.docker.com/">
+    <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+  </a>
 </p>
 
-## 🌐 Live Application
+🚀 Live Demo: [Open My Serverpod App](https://my-serverpod-app.serverpod.space/)
 
-## 🚀 Deployment
+📂 GitHub Repository: [View Source Code](https://github.com/NehaVerma-coder/my_serverpod_app)
 
-The application is deployed using Serverpod Cloud.
+🎥 Demo Video: [▶ Watch Full Project Demonstration](https://drive.google.com/drive/folders/1wADDyD9zHb_0JvqHO5OmFSnykQDIsk3R)
 
-- **Live Application:** https://my-serverpod-app.serverpod.space/
-- **API Host:** https://my-serverpod-app.api.serverpod.space/
-- - **Local Host:** https://my-serverpod-app.api.serverpod.space/
-
-🚀 **Live Demo:**[Open My Serverpod App](https://my-serverpod-app.serverpod.space/)
-
-## 📂 GitHub Repository[View Source Code](https://github.com/NehaVerma-coder/my_serverpod_app)
-
-## 🎥 Demo Video
-[▶ Watch Full Project Demonstration](https://drive.google.com/drive/folders/1wADDyD9zHb_0JvqHO5OmFSnykQDIsk3R)
-
+---
 
 ## 📌 Project Overview
 
@@ -56,10 +55,11 @@ The project demonstrates a Flutter user interface connected to a Serverpod backe
 | Docker | Containerization |
 | Serverpod Cloud | Deployment |
 
+---
 
 ## 🏗️ Project Architecture
 
-This is a full-stack Dart application built with [Serverpod](https://serverpod.dev) and [Flutter](https://flutter.dev).
+This is a full-stack Dart application built with [Serverpod](https://serverpod.dev/) and [Flutter](https://flutter.dev/).
 
 ```mermaid
 flowchart LR
@@ -71,7 +71,7 @@ flowchart LR
         Server["Serverpod Server<br/>(my_serverpod_app_server)"]
     end
 
-    DB[(Database)]
+    DB[(PostgreSQL)]
 
     Flutter -->|calls methods| Client
     Client <-->|HTTP / WebSocket| Server
@@ -113,6 +113,20 @@ my_serverpod_app/
 └── README.md                   # Project documentation
 ```
 
+---
+
+## 🌐 Live Application
+
+### 🚀 Deployment
+
+The application is deployed using Serverpod Cloud.
+
+- **Live Application:** https://my-serverpod-app.serverpod.space/
+- **API Host:** https://my-serverpod-app.api.serverpod.space/
+- **Local Host:** https://my-serverpod-app.api.serverpod.space/
+
+---
+
 ## 📚 Learning Outcomes
 
 - Understanding Flutter and Dart application development.
@@ -123,10 +137,6 @@ my_serverpod_app/
 
 ## 👩‍💻 Author
 
-**Neha Verma**⭐
+**Neha Verma** ⭐
 
 GitHub: [@NehaVerma-coder](https://github.com/NehaVerma-coder)
-
----
-
-
